@@ -1,0 +1,18 @@
+# Downloads (can be large datasets)
+downloads/*.csv
+downloads/*.xlsx
+downloads/*.xls
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store

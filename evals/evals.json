@@ -1,0 +1,29 @@
+{
+  "skill_name": "bi-test-data",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "给我一些电商销售数据做测试，大概5000条",
+      "expected_output": "生成或获取包含订单ID、商品、金额、时间等字段的电商数据，保存为Excel文件",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "需要用户行为数据，包含点击和购买事件，1000条左右",
+      "expected_output": "生成用户行为数据，包含event_type、user_id、timestamp等字段",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "找一份公开的客户流失数据集",
+      "expected_output": "优先从Kaggle或UCI获取真实的客户流失数据，如果没有则生成合成数据",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "生成一份财务报表数据，要有异常值，2000行",
+      "expected_output": "生成财务数据并注入异常值（缺失值、异常大值等）",
+      "files": []
+    }
+  ]
+}
